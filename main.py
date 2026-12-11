@@ -7,8 +7,8 @@ import os
 
 LINE = (
     "Restart required to install updates. "
-    "Your 40 unsaved tabs will be closed forever. "
-    "Relax - you were never going to read any of them anyway."
+    "Your 40 unsaved tabs are closing for good. "
+    "Don't panic - you haven't looked at 39 of them since last month."
 )
 
 
