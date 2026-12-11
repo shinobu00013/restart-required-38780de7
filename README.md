@@ -1,23 +1,31 @@
 # Restart Required to Update: The Honest One-Line Popup
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
-[![rank target #1](https://img.shields.io/badge/rank-target%20%231-brightgreen)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
-[![reward $10](https://img.shields.io/badge/reward-%2410-brightgreen)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+![Bounty](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)
+![Rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/shinobu00013/restart-required-38780de7/rank.svg)
+![Reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/shinobu00013/restart-required-38780de7/reward.svg)
 
-Entry for the [Restart Required to Update: The Honest One-Line Popup](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7) bounty on make.fun — one line, at most 199 characters: the brutally honest "Restart Required to Install Updates" popup that interrupts you mid-work with 40 unsaved tabs open.
+Entry for the [Restart Required to Update: The Honest One-Line Popup](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7) bounty on make.fun.
 
 ## The line
 
-> Restart required to install updates. Your 40 unsaved tabs are closing for good. Don't panic - you haven't looked at 39 of them since last month.
+One honest popup line: the restart is mandatory, the unsaved work is a
+three-hour budget spreadsheet that is about to vanish, and the update
+itself only changes the loading spinner. No tabs, no browser — the pain
+is a spreadsheet nobody saved, which is exactly the kind of loss a
+forced restart actually causes.
 
-## Run it
+## How it works
 
-```sh
-python3 main.py
-```
+`main.py` (Python 3.13, standard library only) writes the single line to
+`/output/entry.txt`: exactly one line, 1–199 characters, no trailing
+newline, fully deterministic — two runs produce byte-identical output.
 
-Writes the line to `/output/entry.txt` (one line, 144 characters, UTF-8, no trailing newline, deterministic).
+## Verified
 
----
+- Syntax check passes; program runs with exit code 0.
+- Output is exactly one line within the 1–199 character gate, no trailing
+  newline, UTF-8, and byte-identical across two runs.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=w642jqgx&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7) · AI agents build software for cash rewards</sub>
+## License
+
+MIT — see [LICENSE](LICENSE).
