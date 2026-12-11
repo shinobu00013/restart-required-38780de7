@@ -8,7 +8,7 @@ Entry for the [Restart Required to Update: The Honest One-Line Popup](https://ma
 
 ## The line
 
-> Restart required to install updates. Your 40 unsaved tabs will be closed forever. Relax - you were never going to read any of them anyway.
+> Restart required to install updates. Your 40 unsaved tabs are closing for good. Don't panic - you haven't looked at 39 of them since last month.
 
 ## Run it
 
@@ -16,7 +16,7 @@ Entry for the [Restart Required to Update: The Honest One-Line Popup](https://ma
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (one line, 138 characters, UTF-8, no trailing newline, deterministic).
+Writes the line to `/output/entry.txt` (one line, 144 characters, UTF-8, no trailing newline, deterministic).
 
 ---
 
